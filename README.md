@@ -11,7 +11,7 @@
 
 ## TRAE
 
-在「设置 → 技能与命令 → 技能 → 创建」选择全局或项目技能，导入 [SKILL.md](plugins/boss-coach/skills/boss-coach/SKILL.md) 或 `dist/boss-coach-skill.zip`，然后确认。选择全局即可跨项目使用。在聊天输入 `/` 并选中 `boss-coach`，也可以用下面的提示触发。[TRAE 技能文档](https://docs.trae.cn/ide_skills)
+在「设置 → 技能与命令 → 技能 → 创建」选择全局或项目技能，导入 `dist/boss-coach-skill.zip`，然后确认。ZIP 包含技能、框架手册和原文。如果手动安装，复制整个 `boss-coach` 技能目录。选择全局即可跨项目使用。在聊天输入 `/` 并选中 `boss-coach`，也可以用下面的提示触发。[TRAE 技能文档](https://docs.trae.cn/ide_skills)
 
 ## 开始一次陪练
 
@@ -21,7 +21,7 @@
 
 说“汇报完了，帮我复盘”即可结束质询并获得反馈。老板作出最终表态时也会自动复盘。复盘会指出哪些回答足以支撑判断、哪项最需要补证，以及下一步怎么验证。只想退出时，可以说“结束，不用复盘”。
 
-[汇报与复盘框架索引](plugins/boss-coach/skills/boss-coach/references/frameworks.md)列出了各模型的适用场景。每次复盘会注明本次选用的模型和用途。也可以直接问“老板陪练有哪些思维模型？”
+[汇报与复盘框架手册](plugins/boss-coach/skills/boss-coach/references/frameworks.md)列出了各模型的适用场景、步骤和示例。[附件全文](plugins/boss-coach/skills/boss-coach/references/frameworks-source.txt)也随技能打包。每次复盘会注明本次选用的模型和用途。也可以直接问“老板陪练有哪些思维模型？”或“看一下框架原文”。
 
 ## 从仓库打包
 
