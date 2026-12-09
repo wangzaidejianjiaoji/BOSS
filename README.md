@@ -1,0 +1,29 @@
+# 老板陪练
+
+`boss-coach` 是一个中文工作汇报陪练技能。老板按轮追问问题界定、方案对应、取舍和验证，每轮只问一个问题。技能只包含文本指令。
+
+## ChatGPT
+
+- **安装完整插件。** 在有上传权限的工作区管理员控制台打开「插件 → 添加 → 上传插件」，选择 `dist/boss-coach-plugin.zip`。上传后按工作区设置开放安装。[ChatGPT 插件文档](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt)
+- **导入独立技能。** 如果工作区开放技能上传，在「插件 → 技能 → 添加 → 从电脑上传」选择 `dist/boss-coach-skill.zip`。技能的可用性取决于套餐和工作区设置。[ChatGPT 技能文档](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
+- **通过 GitHub 同步。** 插件提交推送到 GitHub 后，工作区管理员可以从「插件 → 添加 → 导入市场」填入 [BOSS 仓库](https://github.com/wangzaidejianjiaoji/BOSS)，Path 留空。仓库根目录的市场清单会指向插件。[GitHub 市场导入文档](https://help.openai.com/en/articles/20001504-importing-and-syncing-plugin-marketplaces-from-github)
+
+## TRAE
+
+在「设置 → 技能与命令 → 技能 → 创建」选择全局或项目技能，导入 [SKILL.md](plugins/boss-coach/skills/boss-coach/SKILL.md) 或 `dist/boss-coach-skill.zip`，然后确认。选择全局即可跨项目使用。在聊天输入 `/` 并选中 `boss-coach`，也可以用下面的提示触发。[TRAE 技能文档](https://docs.trae.cn/ide_skills)
+
+## 开始一次陪练
+
+> 开启老板陪练。我想给客服组做一个告警看板。
+
+预期首轮回复是“客服组现在遇到了什么问题？”接下来每次回答一个问题，由老板继续追问。说“结束老板陪练”即可退出。
+
+## 从仓库打包
+
+在已提交源码的仓库根目录运行。修改技能或插件后先提交，再重新生成 ZIP。
+
+```powershell
+New-Item -ItemType Directory -Force dist | Out-Null
+git archive --format=zip --output=dist/boss-coach-plugin.zip HEAD:plugins/boss-coach
+git archive --format=zip --output=dist/boss-coach-skill.zip HEAD:plugins/boss-coach/skills boss-coach
+```

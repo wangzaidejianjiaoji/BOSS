@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "boss-coach",
+  "version": "1.0.0",
+  "description": "模拟老板听工作汇报，逐轮追问问题、方案、取舍和验证。",
+  "repository": "https://github.com/wangzaidejianjiaoji/BOSS",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "老板陪练",
+        "shortDescription": "用老板视角逐轮质询工作汇报",
+        "defaultPrompt": ["开启老板陪练。我想汇报一个方案。"]
+      }
+    }
+  }
+}

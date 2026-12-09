@@ -1,0 +1,20 @@
+{
+  "name": "boss-plugins",
+  "interface": {
+    "displayName": "BOSS"
+  },
+  "plugins": [
+    {
+      "name": "boss-coach",
+      "source": {
+        "source": "local",
+        "path": "./plugins/boss-coach"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
