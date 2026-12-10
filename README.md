@@ -21,7 +21,7 @@
 
 说“汇报完了，帮我复盘”即可结束质询并获得反馈。老板作出最终表态时也会自动复盘。复盘会指出哪些回答足以支撑判断、哪项最需要补证，以及下一步怎么验证。只想退出时，可以说“结束，不用复盘”。
 
-[汇报与复盘框架手册](plugins/boss-coach/skills/boss-coach/references/frameworks.md)列出了各模型的适用场景、步骤和示例。[附件全文](plugins/boss-coach/skills/boss-coach/references/frameworks-source.txt)也随技能打包。每次复盘会注明本次选用的模型和用途。也可以直接问“老板陪练有哪些思维模型？”或“看一下框架原文”。
+[汇报与复盘框架手册](plugins/boss-coach/skills/boss-coach/references/frameworks.md)提供模型选择和使用方法。[100 项思维框架目录](plugins/boss-coach/skills/boss-coach/references/frameworks-catalog.md)可按名称和序号查构成要素。两份附件原文也随技能打包，可从手册打开。每次复盘会注明所用模型和用途，也可以直接问“老板陪练有哪些思维模型？”或“看一下框架原文”。
 
 ## 从仓库打包
 
