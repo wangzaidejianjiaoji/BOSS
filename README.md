@@ -1,5 +1,7 @@
 # 老板陪练
 
+简体中文 | [English](README.en.md)
+
 `boss-coach` 是一个中文工作汇报陪练技能。老板按轮追问问题界定、方案对应、取舍和验证，每轮只问一个问题。陪练结束后，技能根据本次对话给出复盘和可执行建议。
 
 ## Codex
@@ -19,6 +21,8 @@ codex plugin add boss-coach@boss-plugins
 
 ## ChatGPT
 
+如需上传 ZIP，请先按[从仓库打包](#从仓库打包)生成插件包或技能包。
+
 - **安装完整插件。** 在有上传权限的工作区管理员控制台打开「插件 → 添加 → 上传插件」，选择 `dist/boss-coach-plugin.zip`。上传后按工作区设置开放安装。[ChatGPT 插件文档](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt)
 - **更新已上传的插件。** 打开工作区里的「老板陪练」详情，选择「上传新版本」，提交新版 `dist/boss-coach-plugin.zip`。通过 GitHub 管理的插件随市场同步更新。[ChatGPT 插件文档](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt)
 - **导入独立技能。** 如果工作区开放技能上传，在「插件 → 技能 → 添加 → 从电脑上传」选择 `dist/boss-coach-skill.zip`。技能的可用性取决于套餐和工作区设置。[ChatGPT 技能文档](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
@@ -26,7 +30,7 @@ codex plugin add boss-coach@boss-plugins
 
 ## TRAE
 
-在「设置 → 技能与命令 → 技能 → 创建」选择全局或项目技能，导入 `dist/boss-coach-skill.zip`，然后确认。ZIP 包含技能、框架手册和原文。如果手动安装，复制整个 `boss-coach` 技能目录。选择全局即可跨项目使用。在聊天输入 `/` 并选中 `boss-coach`，也可以用下面的提示触发。[TRAE 技能文档](https://docs.trae.cn/ide_skills)
+先按[从仓库打包](#从仓库打包)生成技能包。在「设置 → 技能与命令 → 技能 → 创建」选择全局或项目技能，导入 `dist/boss-coach-skill.zip`，然后确认。ZIP 包含技能、框架手册和原文。如果手动安装，复制整个 `boss-coach` 技能目录。选择全局即可跨项目使用。在聊天输入 `/` 并选中 `boss-coach`，也可以用下面的提示触发。[TRAE 技能文档](https://docs.trae.cn/ide_skills)
 
 ## 开始一次陪练
 
