@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "boss-coach",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "description": "模拟老板听工作汇报，逐轮追问，收场后复盘并给出改进建议。",
   "repository": "https://github.com/wangzaidejianjiaoji/BOSS",
   "extensions": {

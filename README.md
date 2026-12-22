@@ -2,6 +2,21 @@
 
 `boss-coach` 是一个中文工作汇报陪练技能。老板按轮追问问题界定、方案对应、取舍和验证，每轮只问一个问题。陪练结束后，技能根据本次对话给出复盘和可执行建议。
 
+## Codex
+
+把下面这句话发给能运行终端命令、能访问 GitHub 的 Codex 即可。无需提供聊天记录。
+
+> 请检查是否已安装老板陪练。若未安装，请用 Codex CLI 执行 `codex plugin marketplace add wangzaidejianjiaoji/BOSS` 添加插件市场（已有同源市场则跳过），再执行 `codex plugin add boss-coach@boss-plugins`。请核对安装结果并告诉我如何开始陪练。若同名市场来源不同，请先提醒我。
+
+也可以在装有 Git 和支持 `codex plugin` 的 Codex CLI 的电脑上，首次安装时依次运行以下命令。
+
+```sh
+codex plugin marketplace add wangzaidejianjiaoji/BOSS
+codex plugin add boss-coach@boss-plugins
+```
+
+安装后新开对话，选择 `boss-coach`，发送“开启老板陪练。我想给客服组做一个告警看板。”如果无法访问 GitHub，可从其他电脑复制完整仓库（含隐藏目录 `.agents`），将第一条命令中的仓库名换成本地仓库的绝对路径。保留该目录供后续更新。
+
 ## ChatGPT
 
 - **安装完整插件。** 在有上传权限的工作区管理员控制台打开「插件 → 添加 → 上传插件」，选择 `dist/boss-coach-plugin.zip`。上传后按工作区设置开放安装。[ChatGPT 插件文档](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt)
